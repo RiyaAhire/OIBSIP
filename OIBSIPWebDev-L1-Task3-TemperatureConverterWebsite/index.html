@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4f2eb">
+  <title>Degree — Temperature Studio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell" aria-labelledby="page-title">
+    <header class="topline"><a class="brand" href="#" aria-label="Degree home"><span class="brand-mark">°</span> degree<span class="brand-dot">.</span></a><span class="edition">A little clarity for the weather</span></header>
+    <section class="intro">
+      <div class="eyebrow"><span></span> THE TEMPERATURE STUDIO</div>
+      <h1 id="page-title">Feel the <em>difference.</em></h1>
+      <p>One number, every scale. Convert temperatures with a little more perspective.</p>
+    </section>
+    <section class="workspace" aria-label="Temperature conversion">
+      <div class="entry-panel">
+        <div class="panel-heading"><div><span class="step">01 / INPUT</span><h2>What’s the temperature?</h2></div><span class="thermo-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 14.5V5a3 3 0 0 1 6 0v9.5a5 5 0 1 1-6 0Z"/><path d="M12 8v9"/></svg></span></div>
+        <form id="converter-form" novalidate>
+          <label for="temperature">TEMPERATURE</label>
+          <div class="input-row"><input type="text" id="temperature" name="temperature" inputmode="decimal" autocomplete="off" placeholder="21.5" aria-describedby="error-message"><select id="unit" name="unit" aria-label="Input unit"><option value="C">°C</option><option value="F">°F</option><option value="K">K</option></select></div>
+          <div class="quick-picks" aria-label="Try an example"><span>QUICK SCENES</span><button type="button" data-value="-10" data-unit="C">❄ Snow day</button><button type="button" data-value="22" data-unit="C">☁ Room day</button><button type="button" data-value="38" data-unit="C">☀ Summer</button><button type="button" data-value="100" data-unit="C">♨ Boiling</button></div>
+          <button class="convert-button" type="submit">Convert temperature <span aria-hidden="true">↗</span></button>
+        </form>
+        <p class="message" id="error-message" role="alert" aria-live="polite"></p>
+      </div>
+      <div class="results-panel"><div class="temperature-scene" id="temperature-scene" data-state="idle"><div class="scene-spark spark-a">✦</div><div class="scene-spark spark-b">·</div><div class="scene-orbit orbit-one"></div><div class="scene-orbit orbit-two"></div><div class="thermometer-art"><div class="thermo-tube"><div class="thermo-fill" id="thermo-fill"></div><span class="thermo-ticks">···<br>···<br>···</span></div><div class="thermo-bulb"><span id="scene-icon">✳</span></div></div><div class="scene-copy"><span class="scene-kicker">YOUR TEMPERATURE VIBE</span><strong id="scene-label">Waiting for a little input</strong><span id="scene-detail">Pick an example or enter a value</span></div><div class="scene-label" id="scene-label-old" hidden></div></div><div class="results-heading"><div><span class="step">02 / YOUR READINGS</span><h2>Across the scales</h2></div><span class="live-tag"><i></i> INSTANT</span></div>
+        <div class="result-grid" aria-live="polite">
+          <article class="result-card" id="row-c"><div class="result-top"><span class="unit-symbol">°C</span><span class="result-name">CELSIUS</span></div><strong class="result-value placeholder" id="out-c">—</strong><span class="result-note">Metric scale</span></article>
+          <article class="result-card featured" id="row-f"><div class="result-top"><span class="unit-symbol">°F</span><span class="result-name">FAHRENHEIT</span></div><strong class="result-value placeholder" id="out-f">—</strong><span class="result-note">Everyday scale</span></article>
+          <article class="result-card" id="row-k"><div class="result-top"><span class="unit-symbol">K</span><span class="result-name">KELVIN</span></div><strong class="result-value placeholder" id="out-k">—</strong><span class="result-note">Scientific scale</span></article>
+        </div>
+        <div class="scale-track"><div class="scale-track-head"><span>THE THERMAL SPECTRUM</span><span id="spectrum-label">—</span></div><div class="spectrum"><span class="spectrum-marker" id="spectrum-marker"></span></div><div class="spectrum-ends"><span>❄ CHILLY</span><span>COMFY</span><span>☀ TOASTY</span></div></div><div class="absolute-note"><span aria-hidden="true">✳</span><p><b>A universe-sized limit</b><br>Absolute zero is −273.15°C, −459.67°F, or 0 K.</p></div>
+      </div>
+    </section>
+    <footer><span>THREE SCALES, ONE SIMPLE TOOL</span><span>Made for curious minds <b>✳</b></span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
