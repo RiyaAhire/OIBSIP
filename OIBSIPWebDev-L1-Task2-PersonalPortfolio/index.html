@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="description" content="Riya Dada Ahire — Computer Technology student, developer and AI Innovation Club VP building software that helps students." />
+<meta name="theme-color" content="#050a18" />
+<title>Riya Dada Ahire — Creative Developer</title>
+<meta property="og:title" content="Riya Dada Ahire — Creative Developer" />
+<meta property="og:description" content="Turning real problems into working software." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+<noscript><style>#loader{display:none}[data-anim],.split-words{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+
+<div id="loader" aria-hidden="true">
+  <div class="ld-box">
+    <svg class="ld-ring" viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" class="ld-bg"/><circle cx="60" cy="60" r="54" class="ld-fg" id="ldFg"/></svg>
+    <b id="ldNum">0</b>
+  </div>
+  <p>Initialising Riya's universe</p>
+</div>
+
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="noise" aria-hidden="true"></div>
+<div id="scrollBar" aria-hidden="true"></div>
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<!-- ===== Top nav ===== -->
+<header class="nav" id="nav">
+  <a href="#top" class="logo" aria-label="Home">RDA<i></i></a>
+  <nav class="nav-links" id="navLinks" aria-label="Primary">
+    <a href="#about">About</a>
+    <a href="#project">Work</a>
+    <a href="#skills">Skills</a>
+    <a href="#journey">Journey</a>
+    <a href="#internships">Internships</a>
+    <a href="#roles">Roles</a>
+    <a href="#certs">Certs</a>
+    <a href="#contact" class="nav-cta">Contact</a>
+  </nav>
+  <div class="nav-tools">
+    <button id="themeBtn" class="icon-btn" type="button" aria-label="Toggle theme">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button id="menuBtn" class="icon-btn menu-btn" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ===== Side dot navigation ===== -->
+<aside class="dots" id="dots" aria-label="Section navigation">
+  <a href="#top" data-label="Home"></a>
+  <a href="#about" data-label="About"></a>
+  <a href="#project" data-label="Work"></a>
+  <a href="#skills" data-label="Skills"></a>
+  <a href="#journey" data-label="Journey"></a>
+  <a href="#internships" data-label="Internships"></a>
+  <a href="#roles" data-label="Roles"></a>
+  <a href="#certs" data-label="Certs"></a>
+  <a href="#contact" data-label="Contact"></a>
+</aside>
+
+<!-- ===== Navigating arrow ===== -->
+<button class="navarrow" id="navArrow" type="button" aria-label="Go to next section">
+  <svg class="na-ring" viewBox="0 0 80 80"><circle cx="40" cy="40" r="36" class="na-bg"/><circle cx="40" cy="40" r="36" class="na-fg" id="naFg"/></svg>
+  <svg class="na-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M5 13l7 7 7-7"/></svg>
+  <span class="na-label" id="naLabel">Next · About</span>
+</button>
+
+<main id="top">
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero" data-title="Home">
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="hero-glow" aria-hidden="true"></div>
+
+  <div class="wrap hero-inner">
+    <div class="hero-copy" id="heroCopy">
+      <p class="eyebrow"><span class="pulse-dot"></span> Open to internships · 2027 grad</p>
+      <h1 class="hero-title" aria-label="Riya Dada Ahire">
+        <span class="row" data-split>RIYA DADA</span>
+        <span class="row grad" data-split>AHIRE</span>
+      </h1>
+      <p class="role">I build <span class="typed" id="typed"></span><span class="caret"></span></p>
+      <p class="lead">Third-year Computer Technology student at Government Polytechnic Nashik. I turn real problems into working software and have served as Vice President of the AI Innovation Club.</p>
+      <div class="hero-actions">
+        <a class="btn primary magnetic" href="#project">Explore my work <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn ghost magnetic" href="#contact">Say hello</a>
+      </div>
+    </div>
+
+    <div class="hero-visual" id="heroVisual">
+      <div class="portrait tilt">
+        <div class="p-ring"></div>
+        <div class="p-ring r2"></div>
+        <div class="p-img"><img src="assets/photo.jpg" alt="Portrait of Riya Dada Ahire" width="340" height="396" /></div>
+        <div class="orbit" aria-hidden="true">
+          <span class="chip" style="--a:0deg">Python</span>
+          <span class="chip" style="--a:72deg">Django</span>
+          <span class="chip" style="--a:144deg">Java</span>
+          <span class="chip" style="--a:216deg">AI / ML</span>
+          <span class="chip" style="--a:288deg">MySQL</span>
+        </div>
+        <div class="tag-float t1">VP · AI Club</div>
+        <div class="tag-float t2">IIT-B Techfest Ambassador</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-cue" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="cue-line"><i></i></div>
+  </div>
+</section>
+
+<!-- ===== MARQUEE ===== -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="mq">
+    <span>Developer</span><b>✦</b><span>AI Enthusiast</span><b>✦</b><span>Leader</span><b>✦</b><span>Problem Solver</span><b>✦</b><span>Designer</span><b>✦</b>
+    <span>Developer</span><b>✦</b><span>AI Enthusiast</span><b>✦</b><span>Leader</span><b>✦</b><span>Problem Solver</span><b>✦</b><span>Designer</span><b>✦</b>
+  </div>
+</div>
+
+<!-- ===== ABOUT ===== -->
+<section class="section" id="about" data-title="About">
+  <div class="wrap">
+    <div class="sec-head" data-anim="fade-up">
+      <span class="big-num" data-speed="-0.12">01</span>
+      <span class="kicker">About me</span>
+      <h2>Building things that <span class="grad">help students</span></h2>
+    </div>
+    <p class="scrub-text" id="scrubText">I'm a developer who enjoys the messy, real-world side of software, the part where a problem someone actually has becomes something they can click, use and trust. I work across programming, web development, databases and machine learning fundamentals, and I'm looking for practical software roles where I can grow into an industry-ready engineer.</p>
+
+    <div class="stats">
+      <div class="stat glass" data-anim="zoom" style="--d:0ms"><b class="count" data-target="1">0</b><span>Live project</span></div>
+      <div class="stat glass" data-anim="zoom" style="--d:100ms"><b class="count" data-target="4">0</b><span>Leadership roles</span></div>
+      <div class="stat glass" data-anim="zoom" style="--d:200ms"><b class="count" data-target="6">0</b><span>Certifications</span></div>
+      <div class="stat glass" data-anim="zoom" style="--d:300ms"><b class="count" data-target="92" data-suffix="%">0</b><span>SSC score</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECT ===== -->
+<section class="section" id="project" data-title="Work">
+  <div class="wrap">
+    <div class="sec-head" data-anim="fade-up">
+      <span class="big-num" data-speed="-0.12">02</span>
+      <span class="kicker">Featured work</span>
+      <h2>Things I've <span class="grad">shipped</span></h2>
+    </div>
+
+    <article class="project glass" data-anim="blur-up">
+      <div class="proj-info">
+        <div class="badges"><span class="badge live"><i></i> Live</span><span class="badge">Full-stack</span></div>
+        <h3>EduGuide</h3>
+        <p>A web-based admission guidance system for Maharashtra diploma admissions. Students explore colleges and courses using admission data and cutoff trends, then see predicted admission chances based on their preferences.</p>
+        <ul class="tags"><li>Python</li><li>Django</li><li>HTML</li><li>CSS</li><li>Bootstrap</li></ul>
+        <div class="proj-links">
+          <a class="btn primary sm magnetic" href="https://admission-guidance-system.vercel.app" target="_blank" rel="noopener">Open live site ↗</a>
+          <a class="btn ghost sm magnetic" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <div class="proj-visual">
+        <div class="browser" data-parallax="0.06">
+          <div class="b-bar"><i></i><i></i><i></i><span>admission-guidance-system.vercel.app</span></div>
+          <div class="chart">
+            <div class="c-top"><b>Cutoff trends</b><em>Predicted ↗</em></div>
+            <div class="bars">
+              <s style="--h:48%"></s><s style="--h:62%"></s><s style="--h:55%"></s><s style="--h:74%"></s><s style="--h:68%"></s><s style="--h:88%"></s><s style="--h:96%"></s>
+            </div>
+            <svg class="spark" viewBox="0 0 300 60" preserveAspectRatio="none"><path d="M0 50 C40 44 60 30 100 34 S170 16 200 20 S260 6 300 4"/></svg>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="project glass" data-anim="blur-up">
+      <div class="proj-info">
+        <div class="badges"><span class="badge live"><i></i> In progress</span><span class="badge">Data analytics</span></div>
+        <h3>DataPulse</h3>
+        <p>A Django-based data analysis workspace prototype with a dashboard for organizing datasets and exploring analysis, AI-assisted insights, visualizations and reports. The dataset upload feature is currently in progress.</p>
+        <ul class="tags"><li>Python</li><li>Django</li><li>HTML</li><li>Bootstrap</li></ul>
+        <div class="proj-links">
+          <a class="btn ghost sm magnetic" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <div class="proj-visual" aria-hidden="true">
+        <div class="browser" data-parallax="0.04">
+          <div class="b-bar"><i></i><i></i><i></i><span>datapulse · overview</span></div>
+          <div class="chart">
+            <div class="c-top"><b>Dataset activity</b><em>Insights ↗</em></div>
+            <div class="bars">
+              <s style="--h:38%"></s><s style="--h:58%"></s><s style="--h:46%"></s><s style="--h:76%"></s><s style="--h:62%"></s><s style="--h:84%"></s><s style="--h:96%"></s>
+            </div>
+            <svg class="spark" viewBox="0 0 300 60" preserveAspectRatio="none"><path d="M0 48 C36 42 58 22 96 31 S158 46 194 22 S258 18 300 4"/></svg>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ===== SKILLS (horizontal scroll) ===== -->
+<section class="hscroll" id="skills" data-title="Skills">
+  <div class="hs-sticky">
+    <div class="wrap hs-head" data-anim="fade-up">
+      <span class="big-num" data-speed="-0.08">03</span>
+      <span class="kicker">Toolkit</span>
+      <h2>What I <span class="grad">work with</span></h2>
+    </div>
+    <div class="hs-track" id="hsTrack">
+      <article class="skill glass"><i class="s-no">01</i><h3>Programming</h3><div class="meter"><s style="--w:85%"></s></div><p>C, C++, Java, Python</p></article>
+      <article class="skill glass"><i class="s-no">02</i><h3>Web</h3><div class="meter"><s style="--w:82%"></s></div><p>HTML, CSS, JavaScript, Bootstrap, PHP, Django</p></article>
+      <article class="skill glass"><i class="s-no">03</i><h3>Database</h3><div class="meter"><s style="--w:78%"></s></div><p>MySQL</p></article>
+      <article class="skill glass"><i class="s-no">04</i><h3>AI &amp; ML</h3><div class="meter"><s style="--w:70%"></s></div><p>Machine learning fundamentals</p></article>
+      <article class="skill glass"><i class="s-no">05</i><h3>Tools</h3><div class="meter"><s style="--w:88%"></s></div><p>GitHub, Overleaf</p></article>
+      <article class="skill glass"><i class="s-no">06</i><h3>Languages</h3><div class="meter"><s style="--w:90%"></s></div><p>English, Hindi, Marathi</p></article>
+    </div>
+    <div class="hs-progress" aria-hidden="true"><i id="hsBar"></i></div>
+  </div>
+</section>
+
+<!-- ===== JOURNEY ===== -->
+<section class="section" id="journey" data-title="Journey">
+  <div class="wrap">
+    <div class="sec-head" data-anim="fade-up">
+      <span class="big-num" data-speed="-0.12">04</span>
+      <span class="kicker">Journey</span>
+      <h2>From first steps to <span class="grad">90%</span></h2>
+    </div>
+    <ol class="timeline" id="timeline">
+      <li data-anim="fade-right" tabindex="0" role="button" aria-pressed="false"><em><span aria-hidden="true">📘 </span>Class 10</em><b>SSC — 92.40% · A strong start</b><span>Finished Class 10 at St. Lawrence High School Junior College, then set my sights on technology.</span></li>
+      <li data-anim="fade-left" tabindex="0" role="button" aria-pressed="false"><em><span aria-hidden="true">🎓 </span>Diploma admission</em><b>The leap into tech</b><span>Joined Government Polytechnic Nashik and began turning my curiosity about computers into skills I could use.</span></li>
+      <li data-anim="fade-right" tabindex="0" role="button" aria-pressed="false"><em><span aria-hidden="true">💻 </span>FY</em><b>Learning to think in code</b><span>Got to grips with programming and computing fundamentals, one problem at a time.</span></li>
+      <li data-anim="fade-left" tabindex="0" role="button" aria-pressed="false"><em><span aria-hidden="true">🧩 </span>SY</em><b>From concepts to confidence</b><span>Put my learning into practice, took on tougher technical challenges, and grew more confident along the way.</span></li>
+      <li data-anim="fade-right" tabindex="0" role="button" aria-pressed="false"><em><span aria-hidden="true">🚀 </span>TY · Now</em><b>Bringing it all together</b><span>Building on everything I have learned as I complete my diploma. Diploma overall: 90% · Expected graduation 2027.</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== INTERNSHIPS ===== -->
+<section class="section" id="internships" data-title="Internships">
+  <div class="wrap">
+    <div class="sec-head" data-anim="fade-up">
+      <span class="big-num" data-speed="-0.12">05</span>
+      <span class="kicker">Experience</span>
+      <h2>Internships <span class="grad">done</span></h2>
+    </div>
+    <ol class="timeline">
+      <li data-anim="fade-right"><em>DIPEX 2025 · 30 days</em><b>Event Planning &amp; Coordination Intern</b><span>COEP Technological University, Pune · Helped run a state-level exhibition of working models.</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== ROLES (stacking cards) ===== -->
+<section class="section" id="roles" data-title="Roles">
+  <div class="wrap">
+    <div class="sec-head" data-anim="fade-up">
+      <span class="big-num" data-speed="-0.12">06</span>
+      <span class="kicker">Leadership experience</span>
+      <h2>Roles I’ve <span class="grad">held</span></h2>
+    </div>
+    <div class="stack" id="stack">
+      <article class="stack-card glass" style="--i:0"><i class="r-ic">VP</i><div><h3>Former Vice President</h3><em>AI Innovation Club · Government Polytechnic Nashik</em><p>Helped drive student engagement and technical activities around AI, innovation, collaboration and responsible AI.</p></div></article>
+      <article class="stack-card glass" style="--i:1"><i class="r-ic">GR</i><div><h3>Girls Representative</h3><em>Government Polytechnic Nashik</em><p>Representing and supporting fellow students across campus initiatives.</p></div></article>
+      <article class="stack-card glass" style="--i:2"><i class="r-ic">TA</i><div><h3>Techfest Ambassador</h3><em>IIT Bombay</em><p>Promoting one of Asia's largest science and technology festivals to students.</p></div></article>
+      <article class="stack-card glass" style="--i:3"><i class="r-ic">SP</i><div><h3>Internshala Student Partner</h3><em>Internshala</em><p>Connecting students with internships and practical opportunities.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CERTS ===== -->
+<section class="section" id="certs" data-title="Certs">
+  <div class="wrap">
+    <div class="sec-head" data-anim="fade-up">
+      <span class="big-num" data-speed="-0.12">07</span>
+      <span class="kicker">Learning</span>
+      <h2>Certificates &amp; <span class="grad">courses</span></h2>
+    </div>
+    <div class="certs">
+      <div class="cert glass" data-anim="flip-up" style="--d:0ms"><span class="tick"></span><b>Freedom with AI Masterclass</b><span>Freedom with AI · July 2025</span></div>
+      <div class="cert glass" data-anim="flip-up" style="--d:80ms"><span class="tick"></span><b>Claude 101</b><span>Anthropic</span></div>
+      <div class="cert glass" data-anim="flip-up" style="--d:160ms"><span class="tick"></span><b>AI Aware Batch</b><span>Training batch</span></div>
+      <div class="cert glass" data-anim="flip-up" style="--d:240ms"><span class="tick"></span><b>AI Appreciate Batch</b><span>Training batch</span></div>
+      <div class="cert glass" data-anim="flip-up" style="--d:320ms"><span class="tick"></span><b>Python Django Ultimate Beginners</b><span>Udemy</span></div>
+      <div class="cert glass" data-anim="flip-up" style="--d:400ms"><span class="tick"></span><b>Java Programming Fundamentals</b><span>Infosys Springboard</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section contact" id="contact" data-title="Contact">
+  <div class="wrap">
+    <div class="contact-card glass" data-anim="zoom">
+      <span class="kicker">07 · Contact</span>
+      <h2 class="mega">Let's build<br/>something <span class="grad">together</span></h2>
+      <p class="c-sub"><strong>Riya Dada Ahire</strong> · Nashik, Maharashtra</p>
+      <p class="c-sub">Open to internships and practical software projects. Drop a message and I'll get back to you.</p>
+      <a class="mail magnetic" href="mailto:riyahire2345@gmail.com">riyahire2345@gmail.com</a>
+      <div class="hero-actions center">
+        <a class="btn primary magnetic" href="mailto:riyahire2345@gmail.com">Send an email</a>
+        <a class="btn ghost magnetic" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn ghost magnetic" href="https://www.linkedin.com/in/riya-ahire-096032373/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Riya Dada Ahire</span>
+    <span>Nashik, Maharashtra, India</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
